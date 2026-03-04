@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,14 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+# coderefine
+=======
+# coderefine_
+>>>>>>> 043e117d200f839daafe0e2a6b0e2714963d8172
+=======
+# coderefine
+>>>>>>> 36a10cb54ce4ee91e93b52cb889dde3b3b43d136
+>>>>>>> 551a2dcc1f7fa8dc561ef80a3d81d0ef8549c6e4
